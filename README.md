@@ -11,6 +11,7 @@ Draft store replies to 1-3 star app reviews using 34 patterns compiled from 2,86
 | **Author** | [@hawkmill](https://myclaude.sh/u/hawkmill) |
 | **License** | MIT |
 | **Price** | Free |
+| **Downloads** | 1 |
 
 ## Installation
 
